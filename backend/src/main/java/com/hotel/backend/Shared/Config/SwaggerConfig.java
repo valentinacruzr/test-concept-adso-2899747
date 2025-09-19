@@ -9,11 +9,12 @@ import org.springframework.context.annotation.Configuration;
 public class SwaggerConfig {
 
     @Bean
-    public OpenAPI farmaciaApi() {
+    public OpenAPI hotelManagementApi() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("API – Sistema de Farmaciav")
-                        .description("Documentación interactiva de los endpoints del sistema de farmacia.")
+                        .title("API – Hotel Management System")
+                        .description(
+                                "Interactive documentation of the Hotel Management System endpoints, including Reservations, Housekeeping, and Billing modules.")
                         .version("1.0.0"));
     }
 }
